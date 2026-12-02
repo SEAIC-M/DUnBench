@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.vscode/
+/results*/
+/data/
+/tiny-imagenet-200/
+/reinit.sh
